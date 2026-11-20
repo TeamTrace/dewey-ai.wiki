@@ -10,6 +10,8 @@ Notes for the people building and testing Dewey at The Trace: how we work, how t
 
 A quick test: if a stranger installing Dewey would need it, it belongs in `docs/`. If it's about how *we* run the project, it belongs here.
 
+**Start here:** the [worklist (#27)](https://github.com/TeamTrace/dewey-ai/issues/27) lists what to fix next.
+
 ## Pages
 
 - **[How we work](https://github.com/TeamTrace/dewey-ai/wiki/How-we-work)**: the loop for making a change, and the rules we learned the hard way.

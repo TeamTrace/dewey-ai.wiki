@@ -2,7 +2,7 @@ How a change gets from an idea into Dewey, and the rules behind it.
 
 ## The loop
 
-1. **One ticket.** Every change starts as an [issue](https://github.com/TeamTrace/dewey-ai/issues) that says what "done" looks like. The [tracking issue](https://github.com/TeamTrace/dewey-ai/issues) pinned at the top of the list shows the current order of work.
+1. **One ticket.** Every change starts as an [issue](https://github.com/TeamTrace/dewey-ai/issues) that says what "done" looks like. The pinned [worklist, #27](https://github.com/TeamTrace/dewey-ai/issues/27) shows the current order of work.
 2. **One branch per ticket,** named after it: for example `12-azure-byline-description` for issue #12.
 3. **One small pull request.** Write `Fixes #12` in its description, so merging it closes the ticket.
 4. **Merged after you've run it.** Reading the diff isn't enough. Run the change the way a user would (see [Testing Dewey](https://github.com/TeamTrace/dewey-ai/wiki/Testing-Dewey)), then merge.

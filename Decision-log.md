@@ -16,7 +16,7 @@ Each entry: **the decision**, why we made it, and where it's recorded.
 
 **Why.** The one-ticket, one-branch, one-pull-request loop (see [How we work](https://github.com/TeamTrace/dewey-ai/wiki/How-we-work)) needs tickets that pull requests can close.
 
-**Where.** [Issues](https://github.com/TeamTrace/dewey-ai/issues).
+**Where.** Issues [#4](https://github.com/TeamTrace/dewey-ai/issues/4) to [#26](https://github.com/TeamTrace/dewey-ai/issues/26), ordered in the pinned worklist, [#27](https://github.com/TeamTrace/dewey-ai/issues/27).
 
 ## 2026-11-20: Merge the three stacked pull requests into main
 
@@ -38,7 +38,7 @@ Each entry: **the decision**, why we made it, and where it's recorded.
 - Arguing about scope shouldn't block a merge.
 - Deleting files later costs nothing.
 
-**Where.** The "Decide what of the deployment kit local-first keeps" issue.
+**Where.** [#12](https://github.com/TeamTrace/dewey-ai/issues/12), "Local-first setup doesn't use most of the deployment kit".
 
 ## 2026-11-19: Local-first
 

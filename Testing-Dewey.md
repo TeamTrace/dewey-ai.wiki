@@ -28,7 +28,7 @@ python install.py --dry-run --no-browser
 ```
 
 > [!NOTE]
-> Keep `--no-browser`. Without it, on the `open` setup the dry run offers to download a model with Ollama, and really downloads it if you say yes. This is a known bug with its own issue.
+> Keep `--no-browser`. Without it, on the `open` setup the dry run offers to download a model with Ollama, and really downloads it if you say yes. This is a known bug: [#17](https://github.com/TeamTrace/dewey-ai/issues/17).
 
 ## Run the automated tests
 

@@ -8,7 +8,7 @@ Each entry: **the decision**, why we made it, and where it's recorded.
 
 **Why.** The README had grown to about 4,300 words of dense text. The reader we're writing for has typed a few terminal commands but isn't confident. Some copy-paste commands also failed in zsh, the Mac's default shell.
 
-**Where.** The docs pull request, on the `docs-readability` branch.
+**Where.** Pull request [#28](https://github.com/TeamTrace/dewey-ai/pull/28), on the `docs-readability` branch. Merge it once a few installs have been tested from it.
 
 ## 2026-11-20: Use GitHub Issues for the worklist
 
